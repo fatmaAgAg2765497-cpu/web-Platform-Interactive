@@ -1,1 +1,47 @@
+<!DOCTYPE html>
+<html>
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بطاقتي التعريفيه</title>
+  <link rel="stylesheet"href="style.css"type="text/css"/>
+  <style>
+    p{
+      background-color:White;
+      
+    }
+      </style>
+</head>
+
+<body>
+<h1>اهلابكم في صفحتي الشخصيه</h1>  
+<h2>information system student</h2>
+<p>انا طالب في قسم نظم معلومات الاعمال،اهتم بتصميم وتطوير مواقع الويب  انترنت باستخدامhtml,css.</p>       
+<p style="Color:red;font-weight:bold; font-style:italic;">للتواصل معي عبر البريد الالكتروني </p>             <button onclick="welcome()">اهلابكم في صفحتي الشخصيه </button>               
+<button onclick="changeBg()">تغير لون الخلفيه</button>
+<p id="msg"></p>
+<script>
+function welcome(){
+document.getElementById("msg").       innerText="اهلا بكم";   
+
+
+
+}               
+function changeBg(){
+  if (document.body.style.background=== "lightblue"){                document.body.style.background="";         
+  }
+else{
+    document.body.style.background="lightblue"; 
+   } 
+  
+  
+  
+}
+</script>
+
+
+
+</body>
+
+</html>
